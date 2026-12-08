@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Noah Perdóname</string>
+    <string name="title_forgive_me">Noah, ¿nos perdonas a mí y a María?</string>
+    <string name="btn_yes_forgive">Sí, te perdono</string>
+    <string name="btn_no_forgive">No te perdonaré</string>
+    <string name="celebration_title">Sii Noah, gracias, te amo</string>
+    <string name="cd_sorry_illustration">Gatito pidiendo perdón</string>
+    <string name="cd_happy_illustration">Gatito celebrando</string>
+</resources>

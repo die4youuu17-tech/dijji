@@ -1,0 +1,6 @@
+{
+  "name": "Noah Perdóname",
+  "description": "Una app tierna y divertida para pedirle perdón a Noah con botones interactivos y lluvia de confeti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
